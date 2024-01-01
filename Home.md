@@ -120,7 +120,7 @@ HTTP body
 ```referenceImage``` - image object  
 ```images``` - array of image objects  
 ```allowMultipleBodies``` - allow images contains more than 1 body  
-```verifyThreshold``` - distance threshold for verdict value  
+```verifyThreshold``` - distance threshold for verdict value(default 100)  
 ```json
 {
   "firstImage": {
