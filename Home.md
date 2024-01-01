@@ -7,24 +7,24 @@
 * depthType - **string** uint8_t  
 
 ## useCuda
-**bool**
+**bool** optional
 
 ## unitTypes
 **array of strings**(FACE_DETECTOR, FITTER, AGE_ESTIMATOR, GENDER_ESTIMATOR, EMOTION_ESTIMATOR, MASK_ESTIMATOR, EYE_OPENNESS_ESTIMATOR, LIVENESS_ESTIMATOR, GLASSES_ESTIMATOR)(HUMAN_BODY_DETECTOR, POSE_ESTIMATOR)  
 EYE_OPENNESS_ESTIMATOR needs FITTER  
 
 ## allowMultipleBodies
-**bool**
+**bool** optional
 
 ## verifyThreshold
-**double**
+**double** optional
 
 # Requests
 ## /infer
 ```POST```  
 HTTP body  
 ```images``` - array of image objects  
-```useCuda``` - optional true/false **works if images >= 5**  
+```useCuda``` - **works if images >= 5**  
 ```unitTypes``` - available neural network types(FACE_DETECTOR, FITTER, AGE_ESTIMATOR, GENDER_ESTIMATOR, EMOTION_ESTIMATOR, MASK_ESTIMATOR, EYE_OPENNESS_ESTIMATOR, LIVENESS_ESTIMATOR, GLASSES_ESTIMATOR)(HUMAN_BODY_DETECTOR, POSE_ESTIMATOR)  
 ```json
 {
@@ -58,7 +58,7 @@ HTTP body
 HTTP body  
 ```images``` - array of image objects  
 ```referenceImage``` - image object for searching  
-```useCuda``` - optional true/false **works if images >= 5**  
+```useCuda``` - **works if images >= 5**  
 ```verifyThreshold``` - distance threshold for verdict value  
 ```json
 {
