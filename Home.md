@@ -145,6 +145,8 @@ HTTP body
       "data": "/9j/4AAQSkZJRgABAQEASABIAAD/4gxYSUNDX1BST0ZJT...",
       "depthType": "uint8_t"
     }
-  ]
+  ],
+  "allowMultipleBodies": true,
+  "verifyThreshold": 100.0
 }
 ```
